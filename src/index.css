@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-bg: #0B0F19;
+  --color-dark-card: rgba(17, 24, 39, 0.7);
+  --color-accent: #3B82F6;
+}
+
+body {
+  @apply bg-dark-bg text-white min-h-screen font-sans;
+}
+
+/* Glassmorphism utilities */
+.glass-panel {
+  @apply bg-dark-card backdrop-blur-md border border-white/10 shadow-xl rounded-2xl;
+}
+
+/* Custom scrollbar for webkit */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}

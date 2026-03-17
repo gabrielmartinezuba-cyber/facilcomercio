@@ -1,0 +1,17 @@
+{
+  "name": "Avenida 24 hs Market's",
+  "short_name": "Avenida 24hs",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0B0F19",
+  "theme_color": "#0B0F19",
+  "description": "Herramienta Automática OCR y Calculadora de Precios",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
